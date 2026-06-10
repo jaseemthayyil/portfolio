@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Jaseem Thayyil — BCA Graduate & Aspiring Developer from Kerala. Explore my projects, skills, and journey in tech.">
+    <meta name="keywords" content="Jaseem Thayyil, BCA, Developer, Portfolio, Python, JavaScript, Machine Learning">
+    <meta name="author" content="Jaseem Thayyil">
+    <title>Jaseem Thayyil — Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>">
+</head>
+<body>
+
+    <!-- Animated Background -->
+    <div class="bg-orbs">
+        <div class="orb"></div>
+        <div class="orb"></div>
+        <div class="orb"></div>
+    </div>
+    <canvas id="particles-canvas"></canvas>
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <a href="#hero" class="nav-logo">JT.</a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#hero" class="active" data-section="hero">Home</a></li>
+            <li><a href="#about" data-section="about">About</a></li>
+            <li><a href="#skills" data-section="skills">Skills</a></li>
+            <li><a href="#education" data-section="education">Education</a></li>
+            <li><a href="#projects" data-section="projects">Projects</a></li>
+            <li><a href="#contact" data-section="contact">Contact</a></li>
+        </ul>
+        <div class="theme-switcher">
+            <button class="theme-btn active" data-theme="cyber" title="Midnight Cyber">🌌</button>
+            <button class="theme-btn" data-theme="brutalist" title="Neo Brutalist">🏁</button>
+            <button class="theme-btn" data-theme="aurora" title="Minimal Aurora">🌅</button>
+        </div>
+        <div class="nav-toggle" id="navToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <p class="hero-greeting">👋 Hello, I'm</p>
+                    <h1 class="hero-name">
+                        <span class="gradient-text">Jaseem Thayyil</span>
+                    </h1>
+                    <p class="hero-tagline">
+                        <span id="typed-text"></span><span class="typed-cursor">|</span>
+                    </p>
+                    <p class="hero-description">
+                        A passionate BCA graduate from Yenepoya University, Bangalore. 
+                        I love building things with code and exploring the world of 
+                        Machine Learning and Web Development.
+                    </p>
+                    <div class="hero-cta">
+                        <a href="#projects" class="btn btn-primary" id="cta-projects">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M2.036 12.322a1.012 1.012 0 010-.639C3.423 7.51 7.36 4.5 12 4.5c4.638 0 8.573 3.007 9.963 7.178.07.207.07.431 0 .639C20.577 16.49 16.64 19.5 12 19.5c-4.638 0-8.573-3.007-9.963-7.178z" /><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" /></svg>
+                            View My Work
+                        </a>
+                        <a href="#contact" class="btn btn-secondary" id="cta-contact">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" /></svg>
+                            Get In Touch
+                        </a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <div class="stat-number" data-count="4">0</div>
+                            <div class="stat-label">Tech Skills</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-count="1">0</div>
+                            <div class="stat-label">Projects</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-count="2026">0</div>
+                            <div class="stat-label">Graduated</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper">
+                    <div class="hero-image-container">
+                        <img src="WhatsApp Image 2026-06-01 at 10.34.59 AM.jpeg" alt="Jaseem Thayyil" class="hero-image">
+                        <div class="floating-badge">
+                            <span class="badge-icon">🐍</span>
+                            <span>Python</span>
+                        </div>
+                        <div class="floating-badge">
+                            <span class="badge-icon">🤖</span>
+                            <span>ML</span>
+                        </div>
+                        <div class="floating-badge">
+                            <span class="badge-icon">🌐</span>
+                            <span>Web Dev</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section (Bento Grid) -->
+    <section class="about" id="about">
+        <div class="container">
+            <span class="section-label reveal">About Me</span>
+            <h2 class="section-title reveal reveal-delay-1">Behind The Code</h2>
+            <p class="section-subtitle reveal reveal-delay-2">An interactive bento dashboard showcasing my tech journey.</p>
+
+            <div class="bento-grid reveal reveal-delay-3">
+                <!-- Card 1: Bio Profile -->
+                <div class="bento-card bento-bio">
+                    <div class="bento-card-header">
+                        <span class="card-tag">Profile</span>
+                        <h3>Jaseem Thayyil</h3>
+                    </div>
+                    <p>
+                        A recent <strong>BCA graduate</strong> (2026) from <strong>Yenepoya University, Bangalore</strong>. Originally from the beautiful town of <strong>Areekode, Malappuram, Kerala</strong>.
+                    </p>
+                    <p>
+                        My journey bridges front-end user experience and machine learning models, resolving real-world problems with neat, performant solutions.
+                    </p>
+                    <div class="bento-status">
+                        <span class="status-indicator-dot green"></span>
+                        <span class="status-text">Seeking Opportunities</span>
+                    </div>
+                </div>
+
+                <!-- Card 2: Interactive Terminal -->
+                <div class="bento-card bento-terminal">
+                    <div class="terminal-header">
+                        <div class="terminal-dots">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <span class="terminal-title">jaseem@desktop:~</span>
+                    </div>
+                    <div class="terminal-body">
+                        <div class="terminal-welcome">
+                            Welcome to Aura-CLI v1.1.0. Type <span class="term-highlight">help</span> to begin.
+                        </div>
+                        <div class="terminal-output" id="terminalOutput"></div>
+                        <form class="terminal-input-line" id="terminalForm">
+                            <span class="terminal-prompt">user@jaseem:~$</span>
+                            <input type="text" id="terminalInput" autocomplete="off" placeholder="type help...">
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Card 3: Clock & Timezone -->
+                <div class="bento-card bento-clock">
+                    <div class="bento-card-header">
+                        <span class="card-tag">Timezone</span>
+                        <h3>Kerala, IN</h3>
+                    </div>
+                    <div class="clock-display">
+                        <div class="clock-time" id="clockTime">00:00:00</div>
+                        <div class="clock-date" id="clockDate">Loading date...</div>
+                    </div>
+                    <p class="clock-difference" id="clockDiff">Syncing timezone...</p>
+                </div>
+
+                <!-- Card 4: Quick Info Bits -->
+                <div class="bento-card bento-quick-info">
+                    <div class="info-item">
+                        <span class="info-label">Degree</span>
+                        <span class="info-value">BCA (2026)</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Main Stack</span>
+                        <span class="info-value">Python, JS, ML</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Interests</span>
+                        <span class="info-value">AI, UI Design, IoT</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+        <div class="container">
+            <span class="section-label reveal">My Expertise</span>
+            <h2 class="section-title reveal reveal-delay-1">Skills & Technologies</h2>
+            <p class="section-subtitle reveal reveal-delay-2">The tools and technologies I work with.</p>
+
+            <div class="skills-grid">
+                <!-- Frontend -->
+                <div class="skill-category reveal reveal-delay-1">
+                    <div class="skill-category-header">
+                        <div class="skill-category-icon">🎨</div>
+                        <h3 class="skill-category-title">Frontend Development</h3>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">HTML5</span>
+                            <span class="skill-percentage">85%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-bar-fill" data-width="85"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">CSS3</span>
+                            <span class="skill-percentage">75%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-bar-fill" data-width="75"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">JavaScript</span>
+                            <span class="skill-percentage">70%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-bar-fill" data-width="70"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Backend / ML -->
+                <div class="skill-category reveal reveal-delay-2">
+                    <div class="skill-category-header">
+                        <div class="skill-category-icon">⚙️</div>
+                        <h3 class="skill-category-title">Backend & ML</h3>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">Python</span>
+                            <span class="skill-percentage">80%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-bar-fill" data-width="80"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">Machine Learning</span>
+                            <span class="skill-percentage">65%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-bar-fill" data-width="65"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">Data Analysis</span>
+                            <span class="skill-percentage">60%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-bar-fill" data-width="60"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tools -->
+                <div class="skill-category reveal reveal-delay-3">
+                    <div class="skill-category-header">
+                        <div class="skill-category-icon">🛠️</div>
+                        <h3 class="skill-category-title">Tools & Platforms</h3>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">Git & GitHub</span>
+                            <span class="skill-percentage">70%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-bar-fill" data-width="70"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">VS Code</span>
+                            <span class="skill-percentage">85%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-bar-fill" data-width="85"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">Problem Solving</span>
+                            <span class="skill-percentage">75%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-bar-fill" data-width="75"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="education" id="education">
+        <div class="container">
+            <span class="section-label reveal">My Journey</span>
+            <h2 class="section-title reveal reveal-delay-1">Education</h2>
+            <p class="section-subtitle reveal reveal-delay-2">Academic milestones that shaped my path.</p>
+
+            <div class="timeline">
+                <div class="timeline-item reveal">
+                    <div class="timeline-card">
+                        <div class="timeline-date">2023 — 2026</div>
+                        <h3 class="timeline-title">Bachelor of Computer Applications (BCA)</h3>
+                        <p class="timeline-institution">Yenepoya University, Bangalore</p>
+                        <p class="timeline-description">
+                            Completed my undergraduate degree with a focus on computer science fundamentals, 
+                            programming, data structures, and software development. Built a capstone project 
+                            on Fake News Detection using Machine Learning.
+                        </p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal reveal-delay-1">
+                    <div class="timeline-card">
+                        <div class="timeline-date">2021 — 2023</div>
+                        <h3 class="timeline-title">Higher Secondary Education</h3>
+                        <p class="timeline-institution">Kerala, India</p>
+                        <p class="timeline-description">
+                            Completed higher secondary education with a foundation in science and mathematics, 
+                            sparking my initial interest in technology and problem-solving.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <span class="section-label reveal">My Work</span>
+            <h2 class="section-title reveal reveal-delay-1">Featured Projects</h2>
+            <p class="section-subtitle reveal reveal-delay-2">Real-world problems I've tackled with code.</p>
+
+            <div class="project-filters reveal reveal-delay-2">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="ml">Machine Learning</button>
+                <button class="filter-btn" data-filter="web">Web Dev</button>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card reveal" data-category="ml" data-project-id="fake-news">
+                    <div class="project-visual">
+                        <div class="project-visual-icon">🔍</div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-label">Machine Learning</span>
+                        <h3 class="project-title">Fake News Detection</h3>
+                        <p class="project-description">
+                            An ML-powered system that analyzes news articles and classifies them as 
+                            real or fake using Natural Language Processing techniques. Built with Python 
+                            and scikit-learn, achieving high accuracy in detecting misinformation.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">scikit-learn</span>
+                            <span class="tech-tag">NLP</span>
+                            <span class="tech-tag">Pandas</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/JaseemThayyil/Fake-news-detection-using-ML" target="_blank" class="project-link" id="project-github-link">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+                                Code
+                            </a>
+                            <button class="project-link btn-case-study" data-project="fake-news">
+                                📋 Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 - Portfolio -->
+                <div class="project-card reveal reveal-delay-1" data-category="web" data-project-id="portfolio">
+                    <div class="project-visual" style="background: linear-gradient(135deg, rgba(0, 212, 170, 0.15), rgba(255, 107, 107, 0.1));">
+                        <div class="project-visual-icon">🌐</div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-label">Web Development</span>
+                        <h3 class="project-title">Personal Portfolio Website</h3>
+                        <p class="project-description">
+                            A modern, responsive portfolio website built from scratch using vanilla HTML, CSS, 
+                            and JavaScript. Features a dark glassmorphism theme, smooth scroll animations, 
+                            interactive particle effects, and a fully responsive design.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">Responsive</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#hero" class="project-link" id="project-portfolio-link">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" /></svg>
+                                Live Demo
+                            </a>
+                            <button class="project-link btn-case-study" data-project="portfolio">
+                                📋 Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <span class="section-label reveal">Get In Touch</span>
+            <h2 class="section-title reveal reveal-delay-1">Let's Work Together</h2>
+            <p class="section-subtitle reveal reveal-delay-2">Have a project in mind or just want to say hello? I'd love to hear from you.</p>
+
+            <div class="contact-grid">
+                <div class="reveal reveal-delay-2">
+                    <p class="contact-info-text">
+                        I'm currently open to new opportunities and exciting projects. 
+                        Whether you have a question, a proposal, or just want to connect — 
+                        feel free to reach out!
+                    </p>
+                    <div class="contact-methods">
+                        <a href="mailto:jaseemthayyil283@gmail.com" class="contact-method" id="contact-email">
+                            <div class="contact-method-icon">📧</div>
+                            <div>
+                                <div class="contact-method-label">Email</div>
+                                <div class="contact-method-value">jaseemthayyil283@gmail.com</div>
+                            </div>
+                        </a>
+                        <a href="https://github.com/JaseemThayyil" target="_blank" class="contact-method" id="contact-github">
+                            <div class="contact-method-icon">💻</div>
+                            <div>
+                                <div class="contact-method-label">GitHub</div>
+                                <div class="contact-method-value">JaseemThayyil</div>
+                            </div>
+                        </a>
+                        <div class="contact-method" id="contact-location">
+                            <div class="contact-method-icon">📍</div>
+                            <div>
+                                <div class="contact-method-label">Location</div>
+                                <div class="contact-method-value">Areekode, Malappuram, Kerala</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form reveal reveal-delay-3" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" placeholder="John Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email" placeholder="john@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" placeholder="Tell me about your project or just say hi..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-submit" id="submit-btn">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M6 12L3.269 3.126A59.768 59.768 0 0121.485 12 59.77 59.77 0 013.27 20.876L5.999 12zm0 0h7.5" /></svg>
+                        Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="footer-text">
+                    © 2026 Jaseem Thayyil. Built with <span class="heart">❤</span> and lots of ☕
+                </p>
+                <div class="footer-socials">
+                    <a href="mailto:jaseemthayyil283@gmail.com" class="social-link" id="footer-email" title="Email">
+                        📧
+                    </a>
+                    <a href="https://github.com/JaseemThayyil" target="_blank" class="social-link" id="footer-github" title="GitHub">
+                        💻
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Case Study Modal -->
+    <div class="modal" id="projectModal">
+        <div class="modal-overlay" id="modalOverlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <div class="modal-body" id="modalBody">
+                <!-- Content injected dynamically via JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating Ambience Sound Console -->
+    <div class="ambience-console" id="ambienceConsole">
+        <button class="ambience-toggle" id="ambienceToggle" title="Toggle Sound Desk">
+            🔊 <span class="sound-wave-span"></span>
+        </button>
+        <div class="ambience-desk" id="ambienceDesk">
+            <h4>Sound Desk</h4>
+            <p class="sound-desc">Web Audio synthesis engine (100% offline & safe)</p>
+            <div class="sound-control">
+                <div class="sound-info">
+                    <span>Lofi Ambient Chords</span>
+                    <button class="sound-btn" data-sound="lofi" id="btn-lofi">Off</button>
+                </div>
+                <input type="range" class="sound-volume" id="vol-lofi" min="0" max="1" step="0.05" value="0.4">
+            </div>
+            <div class="sound-control">
+                <div class="sound-info">
+                    <span>Synthesized Rain</span>
+                    <button class="sound-btn" data-sound="rain" id="btn-rain">Off</button>
+                </div>
+                <input type="range" class="sound-volume" id="vol-rain" min="0" max="1" step="0.05" value="0.3">
+            </div>
+            <div class="sound-control">
+                <div class="sound-info">
+                    <span>Mechanical Keyboard click</span>
+                    <button class="sound-btn active" data-sound="clicks" id="btn-clicks">On</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
